@@ -14,7 +14,9 @@
 
 Это инструмент для веб разработчиков который упрощает работу с отчётами в масштабных проектах, и быстрого написания `html` элементов.
 
-[Ссылка на Google drive](https://drive.google.com/drive/folders/1qumnPCB4Rsj4RnY-jWwrpvtn9KyCi-Pe?hl=ru)
+[video](https://drive.google.com/file/d/1h2yCUpMlwnmWyO1o0ExqdE1nJsw7hCat/view?usp=sharing)
+
+[presentation](https://docs.google.com/presentation/d/1oBpCqvd8Xvm-HrkXLz2OdQ57nsO2Ekou/edit?usp=sharing&ouid=104491309470950677643&rtpof=true&sd=true)
 
 > Записывает файл ===> обрабатывает ===> вывод в консоле ===> создание отдельного `html` файла.
 
